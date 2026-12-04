@@ -6,7 +6,7 @@
   <title>Match Clock · PoolTimes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/pooltimes.css?v=6"><link rel="stylesheet" href="/theme-switch.css?v=2"><link rel="stylesheet" href="/navigation.css?v=5">
+  <link rel="stylesheet" href="/pooltimes.css?v=6"><link rel="stylesheet" href="/theme-switch.css?v=3"><link rel="stylesheet" href="/navigation.css?v=10">
 </head>
 <body class="pooltimes-home pt-match-clock-home pt-mc-page">
 <header class="pt-nav">
@@ -20,5 +20,5 @@
 </main>
 <dialog id="createMatchDialog" class="pt-dialog"><div class="pt-dialog-head"><div><span class="pt-eyebrow">SET THE CLOCK</span><h2>New Match Clock</h2><p>Choose the two players and set the limits.</p></div><button id="closeCreate" class="pt-close" type="button" aria-label="Close dialog">×</button></div><form id="createMatchForm" class="pt-form"><label><span>PLAYER ONE</span><input name="playerOneName" maxlength="40" placeholder="First player" required></label><label><span>PLAYER TWO</span><input name="playerTwoName" maxlength="40" placeholder="Second player" required></label><div class="pt-form-row"><label><span>MATCH TIME</span><div class="pt-number-field"><input name="matchMinutes" type="number" min="1" max="240" value="30" required><small>MIN</small></div></label><label><span>SHOT CLOCK</span><div class="pt-number-field"><input name="shotClockSeconds" type="number" min="5" max="120" value="30" required><small>SEC</small></div></label></div><div id="createError" class="pt-form-error" role="alert"></div><button class="pt-button pt-button-lime pt-submit" type="submit">Create Match Clock <span>↗</span></button></form></dialog>
 <div id="toast" class="pt-toast" aria-live="polite"></div>
-<script src="/shared.js?v=3"></script><script src="/pooltimes-home.js?v=6"></script><script src="/navigation.js?v=6"></script>
+<script src="/shared.js?v=3"></script><script src="/pooltimes-home.js?v=6"></script><script src="/navigation.js?v=10"></script>
 </body></html>
