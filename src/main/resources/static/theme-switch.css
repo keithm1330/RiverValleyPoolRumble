@@ -28,9 +28,10 @@ html.theme-dark body:not(.tv-body) .tournament-card h3,html.theme-dark body:not(
 html.theme-dark body:not(.tv-body) .card-meta,html.theme-dark body:not(.tv-body) .lede,html.theme-dark body:not(.tv-body) .roster-player small,html.theme-dark body:not(.tv-body) .result-award span,html.theme-dark body:not(.tv-body) .result-award small{color:#9ba99d}
 html.theme-dark body:not(.tv-body) .empty-card,html.theme-dark body:not(.tv-body) .loading-card,html.theme-dark body:not(.tv-body) .empty-roster{border-color:#ffffff26;background:#111b14;color:#aab8aa}
 html.theme-dark body:not(.tv-body) .status-tag,html.theme-dark body:not(.tv-body) .capacity-chip,html.theme-dark body:not(.tv-body) .match-chip{background:#253520;color:#c5e88b}
-html.theme-dark body:not(.tv-body) .btn-dark{background:#d8ff64;color:#142219;box-shadow:0 9px 24px #d8ff6422}
-html.theme-dark body:not(.tv-body) .btn-dark:hover{background:#e3ff91}
-html.theme-dark body:not(.tv-body) .btn-green{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .btn-dark{background:#b9c9ae;color:#17231b;box-shadow:0 9px 24px #b9c9ae22}
+html.theme-dark body:not(.tv-body) .btn-dark:hover{background:#c9d6c0}
+html.theme-dark body:not(.tv-body) .btn-green{background:#b9c9ae;color:#17231b}
+html.theme-dark body:not(.tv-body) .btn-green:hover{background:#c9d6c0}
 html.theme-dark body:not(.tv-body) .btn-outline{border-color:#ffffff26;background:#ffffff08;color:#e2eddf}
 html.theme-dark body:not(.tv-body) .text-link,html.theme-dark body:not(.tv-body) .card-link{color:#c8e99a}
 html.theme-dark body:not(.tv-body) .field>span,html.theme-dark body:not(.tv-body) .kicker,html.theme-dark body:not(.tv-body) .breadcrumb{color:#a8b7a9}
@@ -54,7 +55,7 @@ html.theme-dark body:not(.tv-body) .create-dialog{border-color:#ffffff24;backgro
 html.theme-dark body:not(.tv-body) .dialog-head p,html.theme-dark body:not(.tv-body) .dialog-head h2{color:#edf5e9}
 html.theme-dark body:not(.tv-body) .dialog-close{background:#263720;color:#d8ff64}
 html.theme-dark body:not(.tv-body) .admin-filters button{border-color:#ffffff20;background:#ffffff08;color:#d4e0d2}
-html.theme-dark body:not(.tv-body) .admin-filters button.active{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .admin-filters button.active{background:#b9c9ae;color:#17231b}
 html.theme-dark body:not(.tv-body) .admin-heading h1 em{color:#c4e879}
 html.theme-dark body:not(.tv-body) .admin-row{border-color:#ffffff19;background:linear-gradient(145deg,#16231a,#101a14);color:#edf5e9;box-shadow:0 12px 32px #0003}
 html.theme-dark body:not(.tv-body) .admin-row-info h3{color:#f0f5eb}

@@ -1,0 +1,17 @@
+/* Refined, low-motion pool-table illustration for the Rumble landing hero. */
+body:not(.tv-body) .hero-art{perspective:1000px}
+body:not(.tv-body) .pool-table{width:min(450px,94%);border:14px solid #493727;border-radius:17px;background:linear-gradient(145deg,#9b7650,#39291f 72%);box-shadow:0 32px 68px #16221938,inset 0 0 0 1px #d5b78b88,0 3px 0 #251e19;transform:rotate(-4deg) rotateX(2deg);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease}
+body:not(.tv-body) .hero-art:hover .pool-table{transform:rotate(-2deg) rotateX(1deg) translateY(-4px);box-shadow:0 38px 78px #16221940,inset 0 0 0 1px #d5b78b88,0 3px 0 #251e19}
+body:not(.tv-body) .pool-table:before{inset:-8px;border:1px solid #d5b78b77;border-radius:20px;box-shadow:0 2px 0 #211912,inset 0 0 0 1px #241d17}
+body:not(.tv-body) .table-felt{inset:4px;border-radius:5px;background:radial-gradient(ellipse at 42% 42%,#276342 0%,#174b34 70%,#123b2b 100%);box-shadow:inset 0 0 0 1px #a6c58e42,inset 0 8px 26px #06190c70}
+body:not(.tv-body) .table-felt:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,#ffffff0a,transparent 36%,#06190c12 74%,#ffffff05)}
+body:not(.tv-body) .table-pocket{width:21px;height:21px;background:radial-gradient(circle at 44% 38%,#080d0a,#161711 62%,#7d6040 72%,#291f17 82%);box-shadow:0 0 0 2px #30241b,inset 0 1px 3px #000}
+body:not(.tv-body) .p1{top:-3px;left:-3px}body:not(.tv-body) .p2{top:-3px;right:-3px}body:not(.tv-body) .p3{top:calc(50% - 10px);left:-11px}body:not(.tv-body) .p4{top:calc(50% - 10px);right:-11px}body:not(.tv-body) .p5{bottom:-3px;left:-3px}body:not(.tv-body) .p6{bottom:-3px;right:-3px}
+body:not(.tv-body) .table-line{left:34%;border-color:#dbe8d22e}body:not(.tv-body) .table-dot{width:5px;height:5px;background:#d6e5cb}
+body:not(.tv-body) .ball{width:24px;height:24px;border:1px solid #ffffff72;box-shadow:inset -3px -4px 6px #0005,0 2px 5px #06190c80;transition:transform .35s ease}
+body:not(.tv-body) .hero-art:hover .ball{transform:translateY(-2px)}
+body:not(.tv-body) .ball-white{background:radial-gradient(circle at 32% 27%,#fff,#d5d9d3 74%,#91978f)}body:not(.tv-body) .ball-yellow{background:radial-gradient(circle at 32% 27%,#fff0b0,#d7a928 74%,#956d18)}body:not(.tv-body) .ball-purple{background:radial-gradient(circle at 32% 27%,#e0c3f6,#70418f 74%,#3e2751)}body:not(.tv-body) .ball-red{background:radial-gradient(circle at 32% 27%,#ffc4ac,#c53f32 74%,#79281f)}body:not(.tv-body) .ball-green{background:radial-gradient(circle at 32% 27%,#d4f1bd,#39864a 74%,#245332)}
+html.theme-dark body:not(.tv-body) .pool-table{border-color:#3a2b20;background:linear-gradient(145deg,#856443,#30231a 72%);box-shadow:0 32px 68px #0008,inset 0 0 0 1px #c5a27477,0 3px 0 #17130f}
+@media(max-width:850px){body:not(.tv-body) .pool-table{width:94%}}
+@media(max-width:620px){body:not(.tv-body) .pool-table{width:min(350px,76%);border-width:10px}body:not(.tv-body) .pool-table:before{inset:-6px}body:not(.tv-body) .table-pocket{width:17px;height:17px}body:not(.tv-body) .p3{top:calc(50% - 8px);left:-9px}body:not(.tv-body) .p4{top:calc(50% - 8px);right:-9px}body:not(.tv-body) .ball{width:20px;height:20px}body:not(.tv-body) .hero-art:hover .pool-table{transform:rotate(-4deg) rotateX(2deg)}}
+@media(prefers-reduced-motion:reduce){body:not(.tv-body) .pool-table,body:not(.tv-body) .ball{transition:none}}

@@ -1,0 +1,9 @@
+/* Align the Rumble and live-tournament content grid with the PoolTimes landing pages. */
+body:not(.tv-body) .wrap{width:min(1200px,calc(100% - 56px));max-width:1200px}
+body:not(.tv-body) .hero.wrap{width:100%;max-width:none;padding-left:max(30px,calc((100vw - 1200px)/2 + 30px));padding-right:max(30px,calc((100vw - 1200px)/2 + 30px))}
+body:not(.tv-body) .live-page{width:min(1200px,calc(100% - 48px));max-width:1200px}
+@media(max-width:760px){
+ body:not(.tv-body) .wrap{width:calc(100% - 36px)}
+ body:not(.tv-body) .hero.wrap{width:100%;padding-right:20px;padding-left:20px}
+ body:not(.tv-body) .live-page{width:calc(100% - 28px);max-width:calc(100% - 28px)}
+}

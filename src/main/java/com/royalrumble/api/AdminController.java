@@ -53,6 +53,7 @@ public class AdminController {
         map.put("id", t.getId()); map.put("name", t.getName()); map.put("status", t.getStatus());
         map.put("playerCount", service.players(t.getId()).size());
         map.put("playerLimit", t.getPlayerLimit()); map.put("matchCount", service.games(t.getId()).size());
+        map.put("gameType", t.getGameType()); map.put("turnCount", service.turns(t.getId()).size());
         return map;
     }
 }

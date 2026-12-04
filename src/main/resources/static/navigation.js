@@ -2,7 +2,7 @@
  const header=document.querySelector('.nav, .pt-nav, .tv-nav');
  if(!header)return;
 
- const features=[['Home','/'],['Match Clock','/match-clock.html'],['RumbleGame','/rumble.html'],['Live tournaments','/live.html']];
+ const features=[['Home','/'],['Match Clock','/match-clock.html'],['RumbleGame','/rumble.html'],['Killers','/killers.html'],['Live tournaments','/live.html']];
  const themeKeys=['pooltimes.theme','royalrumble.theme'];
  let darkTheme=document.documentElement.classList.contains('theme-dark');
  try{
@@ -58,6 +58,7 @@
     <a href="/"><span>Home<small>All games and matches</small></span><b>↗</b></a>
     <a href="/match-clock.html"><span>Match Clock<small>Live match timers</small></span><b>↗</b></a>
     <a href="/rumble.html"><span>RumbleGame<small>Winner stays tournaments</small></span><b>↗</b></a>
+    <a href="/killers.html"><span>Killers<small>Last life standing</small></span><b>↗</b></a>
     <a href="/live.html"><span>Live tournaments<small>Follow games in progress</small></span><b>↗</b></a>
    </nav><a class="site-menu-host" href="/rumble.html?create=1">Host a tournament <span>↗</span></a></div>
    <div class="site-menu-bottom"><span>APPEARANCE</span><div class="site-menu-theme"></div></div>
