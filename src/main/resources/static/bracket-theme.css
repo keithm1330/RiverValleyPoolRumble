@@ -1,0 +1,5 @@
+.bracket-page{--surface:var(--white);--text:var(--ink);--soft:var(--mint);--accent:#4f8056}
+.theme-dark .bracket-page{--accent:#acd77a}
+.bracket-page .btn-outline{background:var(--white);color:var(--ink);border-color:var(--line)}
+.bracket-page .standings-head,.bracket-page .standings-row{grid-template-columns:minmax(0,1fr) repeat(4,38px)}
+.theme-dark .bracket-page .fixture-side button{color:#142219}
