@@ -1,0 +1,79 @@
+.theme-switch-wrap{display:inline-flex;align-items:center;margin-left:10px}
+.theme-switch{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:0 10px;border:1px solid #dfe7dd;border-radius:12px;background:#ffffffd9;color:#3d5d42;font:700 9px var(--sans);cursor:pointer;transition:background .18s,border .18s,transform .18s}
+.theme-switch:hover{transform:translateY(-1px);border-color:#b9cbb3;background:#fff}
+.theme-switch-track{position:relative;display:block;width:28px;height:16px;border-radius:99px;background:#dce5da;transition:background .2s}
+.theme-switch-track i{position:absolute;top:3px;left:3px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #102a1b40;transition:transform .2s}
+.theme-switch[aria-pressed=true] .theme-switch-track{background:#75a848}
+.theme-switch[aria-pressed=true] .theme-switch-track i{transform:translateX(12px)}
+.mobile-menu .theme-switch{width:100%;min-height:46px;justify-content:space-between;margin-top:5px;padding:0 12px;border-color:#e1e9de;background:#f5f8f2;color:#38553d;border-radius:11px;font-size:11px}
+html.theme-dark body:not(.tv-body){--ink:#edf5e9;--muted:#a1afa3;--line:#29392e;--paper:#0a120e;--white:#111c15;--green:#d8ff64;--green-dark:#a4d34c;--forest:#142b1d;--mint:#1a2a1c;background-color:#09120d;background-image:radial-gradient(ellipse at 86% 4%,#28432d66,transparent 32rem),radial-gradient(ellipse at 5% 38%,#13231a99,transparent 30rem);color:var(--ink)}
+html.theme-dark body:not(.tv-body) ::selection{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .nav{border-color:#ffffff17;background:#09120ee8;box-shadow:0 8px 26px #0003}
+html.theme-dark body:not(.tv-body) .logo,html.theme-dark body:not(.tv-body) .footer .logo{color:#f2f7ed}
+html.theme-dark body:not(.tv-body) .logo-heavy{color:#9ba99e}
+html.theme-dark body:not(.tv-body) .logo-mark{background:linear-gradient(145deg,#e1ff88,#b8ef55);color:#142219}
+html.theme-dark body:not(.tv-body) .nav nav a,html.theme-dark body:not(.tv-body) .nav-back{color:#c0cec1}
+html.theme-dark body:not(.tv-body) .nav-cta{border-color:#ffffff20;background:#ffffff0b;color:#e8f2e5}
+html.theme-dark body:not(.tv-body) .admin-link{background:#1b2b1f;color:#c5e0b0}
+html.theme-dark body:not(.tv-body) .hero{background:radial-gradient(ellipse at 78% 50%,#1d3524 0,transparent 40%),linear-gradient(115deg,#101a13,#111d15 55%,#17251a)}
+html.theme-dark body:not(.tv-body) .hero:after{border-color:#d8ff6416;box-shadow:0 0 0 50px #d8ff6407,0 0 0 105px #d8ff6404}
+html.theme-dark body:not(.tv-body) .hero h1,html.theme-dark body:not(.tv-body) .section-top h2,html.theme-dark body:not(.tv-body) .how-inner h2{color:#f0f5eb}
+html.theme-dark body:not(.tv-body) .hero h1 span,html.theme-dark body:not(.tv-body) .live-heading h1 em{color:#c4e879}
+html.theme-dark body:not(.tv-body) .hero-copy>p,html.theme-dark body:not(.tv-body) .section-top p,html.theme-dark body:not(.tv-body) .live-heading p,html.theme-dark body:not(.tv-body) .lede{color:#a7b5a8}
+html.theme-dark body:not(.tv-body) .pill{border-color:#ffffff1a;background:#ffffff08;color:#c6dfa9}
+html.theme-dark body:not(.tv-body) .hero-glow{background:radial-gradient(circle,#223c27 0,#15251a 48%,transparent 73%)}
+html.theme-dark body:not(.tv-body) .art-tag,html.theme-dark body:not(.tv-body) .tournament-card,html.theme-dark body:not(.tv-body) .live-card,html.theme-dark body:not(.tv-body) .panel,html.theme-dark body:not(.tv-body) .match-card,html.theme-dark body:not(.tv-body) .result-award,html.theme-dark body:not(.tv-body) .roster-player,html.theme-dark body:not(.tv-body) .admin-login,html.theme-dark body:not(.tv-body) .admin-item{border-color:#ffffff19;background:linear-gradient(145deg,#16231a,#101a14);color:#edf5e9;box-shadow:0 15px 42px #0003}
+html.theme-dark body:not(.tv-body) .tournament-card:hover,html.theme-dark body:not(.tv-body) .live-card:hover,html.theme-dark body:not(.tv-body) .result-award:hover{border-color:#d8ff6444;box-shadow:0 18px 44px #0005}
+html.theme-dark body:not(.tv-body) .tournament-card h3,html.theme-dark body:not(.tv-body) .live-card h2,html.theme-dark body:not(.tv-body) .panel h2,html.theme-dark body:not(.tv-body) .panel h3,html.theme-dark body:not(.tv-body) .roster-player b,html.theme-dark body:not(.tv-body) .admin-item b,html.theme-dark body:not(.tv-body) .result-award b{color:#f0f5eb}
+html.theme-dark body:not(.tv-body) .card-meta,html.theme-dark body:not(.tv-body) .lede,html.theme-dark body:not(.tv-body) .roster-player small,html.theme-dark body:not(.tv-body) .result-award span,html.theme-dark body:not(.tv-body) .result-award small{color:#9ba99d}
+html.theme-dark body:not(.tv-body) .empty-card,html.theme-dark body:not(.tv-body) .loading-card,html.theme-dark body:not(.tv-body) .empty-roster{border-color:#ffffff26;background:#111b14;color:#aab8aa}
+html.theme-dark body:not(.tv-body) .status-tag,html.theme-dark body:not(.tv-body) .capacity-chip,html.theme-dark body:not(.tv-body) .match-chip{background:#253520;color:#c5e88b}
+html.theme-dark body:not(.tv-body) .btn-dark{background:#d8ff64;color:#142219;box-shadow:0 9px 24px #d8ff6422}
+html.theme-dark body:not(.tv-body) .btn-dark:hover{background:#e3ff91}
+html.theme-dark body:not(.tv-body) .btn-green{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .btn-outline{border-color:#ffffff26;background:#ffffff08;color:#e2eddf}
+html.theme-dark body:not(.tv-body) .text-link,html.theme-dark body:not(.tv-body) .card-link{color:#c8e99a}
+html.theme-dark body:not(.tv-body) .field>span,html.theme-dark body:not(.tv-body) .kicker,html.theme-dark body:not(.tv-body) .breadcrumb{color:#a8b7a9}
+html.theme-dark body:not(.tv-body) .field input,html.theme-dark body:not(.tv-body) .input-affix,html.theme-dark body:not(.tv-body) input,html.theme-dark body:not(.tv-body) select,html.theme-dark body:not(.tv-body) textarea{border-color:#ffffff24;background:#0b140e;color:#eef5e9}
+html.theme-dark body:not(.tv-body) input::placeholder,html.theme-dark body:not(.tv-body) textarea::placeholder{color:#758579}
+html.theme-dark body:not(.tv-body) .signup-panel,html.theme-dark body:not(.tv-body) .rules-panel{background:#111b14}
+html.theme-dark body:not(.tv-body) .rule-line{border-color:#ffffff18}
+html.theme-dark body:not(.tv-body) .rule-line b,html.theme-dark body:not(.tv-body) .field strong{color:#edf5e9}
+html.theme-dark body:not(.tv-body) .rule-line small,html.theme-dark body:not(.tv-body) .photo-line small{color:#9aa99b}
+html.theme-dark body:not(.tv-body) .photo-pick{border-color:#476241;background:#1a2a1b}
+html.theme-dark body:not(.tv-body) .host-panel{border-color:#d8ff6422;background:#17251a;color:#edf5e9}
+html.theme-dark body:not(.tv-body) .host-panel p{color:#a9b8a8}
+html.theme-dark body:not(.tv-body) .match-clock,html.theme-dark body:not(.tv-body) .player-tile,html.theme-dark body:not(.tv-body) .live-player,html.theme-dark body:not(.tv-body) .stat-box{border-color:#ffffff18;background:linear-gradient(145deg,#18251b,#111b15);color:#edf5e9}
+html.theme-dark body:not(.tv-body) .player-tile h2,html.theme-dark body:not(.tv-body) .live-player b{color:#f2f7ec}
+html.theme-dark body:not(.tv-body) .match-clock strong,html.theme-dark body:not(.tv-body) .match-instruction{color:#bddf8c}
+html.theme-dark body:not(.tv-body) .match-clock span,html.theme-dark body:not(.tv-body) .clock-status,html.theme-dark body:not(.tv-body) .player-tile p{color:#a0afa2}
+html.theme-dark body:not(.tv-body) .winner-result{background:linear-gradient(115deg,#14281a,#1a3421);color:#edf5e9}
+html.theme-dark body:not(.tv-body) .result-award-icon{background:#263720;color:#d8ff64}
+html.theme-dark body:not(.tv-body) .footer{border-color:#ffffff1a;color:#93a294}
+html.theme-dark body:not(.tv-body) .create-dialog{border-color:#ffffff24;background:#111b14;color:#edf5e9}
+html.theme-dark body:not(.tv-body) .dialog-head p,html.theme-dark body:not(.tv-body) .dialog-head h2{color:#edf5e9}
+html.theme-dark body:not(.tv-body) .dialog-close{background:#263720;color:#d8ff64}
+html.theme-dark body:not(.tv-body) .admin-filters button{border-color:#ffffff20;background:#ffffff08;color:#d4e0d2}
+html.theme-dark body:not(.tv-body) .admin-filters button.active{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .admin-heading h1 em{color:#c4e879}
+html.theme-dark body:not(.tv-body) .admin-row{border-color:#ffffff19;background:linear-gradient(145deg,#16231a,#101a14);color:#edf5e9;box-shadow:0 12px 32px #0003}
+html.theme-dark body:not(.tv-body) .admin-row-info h3{color:#f0f5eb}
+html.theme-dark body:not(.tv-body) .admin-row-info span,html.theme-dark body:not(.tv-body) .admin-count,html.theme-dark body:not(.tv-body) .admin-note{color:#9ba99d}
+html.theme-dark body:not(.tv-body) .admin-status{color:#c0dd99}
+html.theme-dark body:not(.tv-body) .admin-view-link{color:#c8e99a}
+html.theme-dark body:not(.tv-body) .admin-delete{border-color:#ffffff20;background:#ffffff08;color:#ffb1a6}
+html.theme-dark body:not(.tv-body) .admin-delete:hover{border-color:#ffb1a655;background:#6c292328}
+html.theme-dark body:not(.tv-body) .admin-error{color:#ffaaa0}
+html.theme-dark body:not(.tv-body) .toast{background:#d8ff64;color:#142219}
+html.theme-dark body:not(.tv-body) .mobile-menu{border-color:#ffffff20;background:#111b14;box-shadow:0 22px 65px #0008}
+html.theme-dark body:not(.tv-body) .mobile-menu-head{color:#a6b5a6}
+html.theme-dark body:not(.tv-body) .mobile-menu-head button{background:#263720;color:#d8ff64}
+html.theme-dark body:not(.tv-body) .mobile-menu>a{color:#edf5e9}
+html.theme-dark body:not(.tv-body) .mobile-menu>a:hover{background:#1a2a1d}
+html.theme-dark body:not(.tv-body) .mobile-menu .theme-switch{border-color:#ffffff1c;background:#17251a;color:#edf5e9}
+html.theme-dark body:not(.tv-body) .nav-toggle{border-color:#ffffff22;background:#17231a}
+html.theme-dark body:not(.tv-body) .nav-toggle span{background:#e6f0e2}
+html.theme-dark body:not(.tv-body) .theme-switch{border-color:#ffffff24;background:#152218;color:#e6f0e2}
+html.theme-dark body:not(.tv-body) .theme-switch:hover{border-color:#d8ff6460;background:#1c2b1d}
+@media(max-width:850px){.theme-switch-wrap{margin-left:0}.theme-switch-copy{display:none}.theme-switch{width:42px;padding:0}.mobile-menu .theme-switch-copy{display:inline}.mobile-menu .theme-switch{width:100%;padding:0 12px}}
+@media(max-width:620px){.theme-switch-wrap{display:none}}
